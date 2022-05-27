@@ -36,3 +36,14 @@ _Opcion 3_
 Después de haber jugado alguna partida mas de un solo jugador y
 Volvemos al MENU PRINCIPAL ,pero  esta vez vamos a elegir la opción dos para ver los resultados de otros jugadores
 
+![IMAGEN9](https://github.com/aigora/twQ103_2122-purple/blob/master/imagenes%20wiki/IMAGEN%209.png?raw=true)
+
+Aquí aparecen el nombre del jugador y a continuación aparece la puntuación la cual va en función del tiempo que tarda ,contado por el programa
+
+_Opcion 1_
+
+![IMAGEN10](https://github.com/aigora/twQ103_2122-purple/blob/master/imagenes%20wiki/IMAGEN%2010.png?raw=true)
+
+_Realizamos la comprobación abriendo el fichero_
+
+![IMAGEN11](https://github.com/aigora/twQ103_2122-purple/blob/master/imagenes%20wiki/IMAGEN%2011.png?raw=true)
