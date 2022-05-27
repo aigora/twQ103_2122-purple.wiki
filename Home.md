@@ -9,7 +9,7 @@ _Opcion:1_
 
 ![IMAGEN2](https://github.com/aigora/twQ103_2122-purple/blob/master/imagenes%20wiki/IMAGEN%202.png?raw=true)
 
-Comenzaremos con la realización de un intento de salir del edificio con la opción de un solo jugador
+*Comenzaremos con la realización de un intento de salir del edificio con la opción de un solo jugador*
 
 ![IMAGEN3](https://github.com/aigora/twQ103_2122-purple/blob/master/imagenes%20wiki/IMAGEN%203.png?raw=true)
 
@@ -32,3 +32,7 @@ _Opcion 134_
 _Opcion 3_
 
 ![IMAGEN8](https://github.com/aigora/twQ103_2122-purple/blob/master/imagenes%20wiki/IMAGEN%208.png?raw=true)
+
+Después de haber jugado alguna partida mas de un solo jugador y
+Volvemos al MENU PRINCIPAL ,pero  esta vez vamos a elegir la opción dos para ver los resultados de otros jugadores
+
