@@ -34,11 +34,11 @@ _Opcion 3_
 ![IMAGEN8](https://github.com/aigora/twQ103_2122-purple/blob/master/imagenes%20wiki/IMAGEN%208.png?raw=true)
 
 Después de haber jugado alguna partida mas de un solo jugador y
-Volvemos al MENU PRINCIPAL ,pero  esta vez vamos a elegir la opción dos para ver los resultados de otros jugadores
+Volvemos al MENU PRINCIPAL , pero  esta vez vamos a elegir la opción dos para ver los resultados de otros jugadores
 
 ![IMAGEN9](https://github.com/aigora/twQ103_2122-purple/blob/master/imagenes%20wiki/IMAGEN%209.png?raw=true)
 
-Aquí aparecen el nombre del jugador y a continuación aparece la puntuación la cual va en función del tiempo que tarda ,contado por el programa
+Aquí aparecen el nombre del jugador y a continuación aparece la puntuación la cual va en función del tiempo que tarda en realizar las pruebas , contado por el programa
 
 _Opcion 1_
 
