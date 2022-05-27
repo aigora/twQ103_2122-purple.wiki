@@ -2,18 +2,32 @@
 Bienvenidos a la guía y demostración de nuestro cape room .
 
 Primero comenzamos con la compilación y nos aparecerá el menú principal
-https://github.com/aigora/twQ103_2122-purple/blob/master/imagenes%20wiki/IMAGEN%201.png
+![IMAGEN1](https://github.com/aigora/twQ103_2122-purple/blob/master/imagenes%20wiki/IMAGEN%201.png?raw=true)
+
 _Opcion:1_
-https://github.com/aigora/twQ103_2122-purple/blob/master/imagenes%20wiki/IMAGEN%202.png
+
+![IMAGEN2](https://github.com/aigora/twQ103_2122-purple/blob/master/imagenes%20wiki/IMAGEN%202.png?raw=true)
+
 Comenzaremos con la realización de un intento de salir del edificio con la opción de un solo jugador
---
+
+![IMAGEN3](https://github.com/aigora/twQ103_2122-purple/blob/master/imagenes%20wiki/IMAGEN%203.png?raw=true)
+
 _Por ejemplo:Maria_
---
+
+![IMAGEN4](https://github.com/aigora/twQ103_2122-purple/blob/master/imagenes%20wiki/IMAGEN%204.png?raw=true)
+
 _Opcion 1_
---
+
+![IMAGEN5](https://github.com/aigora/twQ103_2122-purple/blob/master/imagenes%20wiki/IMAGEN%205.png?raw=true)
+
 _Opcion 3_
---
+
+![IMAGEN6](https://github.com/aigora/twQ103_2122-purple/blob/master/imagenes%20wiki/IMAGEN%206.png?raw=true)
+
 _Opcion 134_
---
+
+![IMAGEN7](https://github.com/aigora/twQ103_2122-purple/blob/master/imagenes%20wiki/IMAGEN%207.png?raw=true)
+
 _Opcion 3_
---
+
+![IMAGEN8](https://github.com/aigora/twQ103_2122-purple/blob/master/imagenes%20wiki/IMAGEN%208.png?raw=true)
