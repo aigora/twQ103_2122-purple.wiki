@@ -72,7 +72,7 @@ _opción 3_
 
 ![IMAGEN17](https://github.com/aigora/twQ103_2122-purple/blob/master/imagenes%20wiki/IMAGEN%2017.png?raw=true)
 
-Finalizando asa el modo de dos jugadores. Por ultimo vamos a ver que realmente el juego sin empezar a jugar nos da la opción de finalizar 
+Finalizando asi el modo de dos jugadores. Por ultimo vamos a ver que realmente el juego sin empezar a jugar nos da la opción de finalizar 
 
 ![IMAGEN18](https://github.com/aigora/twQ103_2122-purple/blob/master/imagenes%20wiki/IMAGEN%2018.png?raw=true)
 
